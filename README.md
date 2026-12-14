@@ -1,5 +1,7 @@
 # SMART-VISION-AMR
 
+**팀 통합 과정의 기록**　이 저장소는 주행 모듈을 웹 배송 관제와 연결하던 단계의 실행 절차와 인수인계 자료를 담고 있습니다. [개인 담당 A* 코드](https://github.com/waterhyunsu/SMART-VISION-AMR) · [팀 최종본](https://github.com/kiki8105/SMART-VISION-AMR) · [최종 시연](https://velog.io/@waterhyunsu/smart-vision-amr-team-5-demo-retrospective)
+
 TurtleBot3 Waffle Pi가 저장 지도에서 A* 경로를 만들고 Nav2로 이동하는 프로젝트입니다.
 Gazebo에서 먼저 시험하고, 실제 로봇과 웹 배송 관제로 이어서 사용할 수 있습니다.
 
